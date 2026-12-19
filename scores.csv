@@ -1,0 +1,501 @@
+acc,in_deg,out_deg,in_cnt,out_cnt,in_amt,out_amt,flow_ratio,max_in_2h,median_hold_min,cycles3,fast_cycles3,deg,bank,type,label,pred,score,reasons
+ACC0000,8,5,8,5,20197.260000000002,7577.619999999999,0.375162018906579,1,2536.0,1,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0001,3,6,3,7,2936.3199999999997,2851.6800000000003,0.9708441708768539,1,7377.0,1,0,9,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0002,6,11,6,11,6994.129999999999,18213.399999999998,2.6037257349041405,1,924.5,1,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0003,9,7,9,7,10892.11,10431.91,0.9576613106817061,1,5038.0,1,0,16,BankB,normal,0,0,0.0,passes through ~96% of incoming money
+ACC0004,8,6,9,6,13803.12,34238.92,2.4803406519213103,1,4331.5,0,0,14,BankB,normal,0,0,0.02,flagged by model (no single rule dominates)
+ACC0005,8,6,8,6,21283.19,16601.83,0.7800076018866587,1,1066.0,2,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0006,4,10,4,10,5718.19,16842.02,2.9448261029971032,1,4203.0,1,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0007,7,7,7,7,8993.18,13692.350000000002,1.5223566795416594,1,2850.0,1,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0008,4,8,4,8,4185.52,15918.789999999999,3.8023919627757654,1,6387.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0009,6,4,7,4,19497.39,5054.13,0.2592075550853173,1,7908.0,0,0,10,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0010,7,7,7,7,13084.67,10388.19,0.7938600010545888,1,3470.0,5,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0011,7,11,7,11,18494.27,18719.350000000002,1.0121155300787716,1,3104.5,1,0,18,BankA,normal,0,0,0.0,passes through ~101% of incoming money
+ACC0012,3,5,3,6,2440.3199999999997,7332.47,3.0034858191470195,2,5293.5,0,0,8,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0013,7,7,7,7,15009.929999999997,9637.68,0.6420441638192972,1,4579.0,3,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0014,6,8,6,8,6068.549999999999,9026.89,1.4872420525409629,1,4939.0,1,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0015,8,5,8,5,7658.76,4659.16,0.6082644887046069,1,2967.0,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0016,7,10,7,10,6971.61,25331.730000000003,3.6330341149153624,1,2668.5,0,0,17,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0017,1,4,1,4,5668.46,8016.49,1.4139776980523717,1,11422.0,0,0,5,BankB,normal,0,0,0.03,flagged by model (no single rule dominates)
+ACC0018,12,8,12,8,47514.35,56466.91,1.1883930140470396,10,2240.0,1,0,20,BankD,mule,1,1,0.95,10 inbound transfers within 2 hours; passes through ~119% of incoming money
+ACC0019,5,6,5,6,10306.59,8287.94,0.8040618612110105,1,557.0,0,0,11,BankC,normal,0,0,0.015,passes through ~80% of incoming money
+ACC0020,8,3,8,3,51740.56,35143.54,0.6792129962838385,6,15902.0,1,0,11,BankA,mule,1,1,0.545,6 inbound transfers within 2 hours
+ACC0021,9,7,9,7,21063.29,7680.02,0.36459904416431793,1,3270.0,0,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0022,11,7,11,7,21559.74,11848.87,0.5495576682432978,1,993.0,1,0,18,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0023,5,6,5,6,4514.68,21900.22,4.849816638911526,1,5173.0,0,0,11,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0024,4,12,4,13,17598.72,13698.97,0.7783629512287694,1,6420.0,1,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0025,12,9,12,9,18795.070000000003,20072.77,1.0679237734271045,1,2020.0,1,0,21,BankB,normal,0,0,0.03,passes through ~107% of incoming money
+ACC0026,1,5,1,5,846.49,2149.73,2.5365845024720057,1,236.0,0,0,6,BankB,normal,0,0,0.015,funds moved out ~236 min after arriving
+ACC0027,8,10,8,10,20183.550000000003,19707.04,0.9763427968421391,1,1578.0,0,0,18,BankC,normal,0,0,0.005,passes through ~98% of incoming money
+ACC0028,5,8,5,9,3183.5,16434.06,5.160640602920396,1,5521.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0029,10,12,11,12,26869.39,12798.419999999998,0.4763019814747757,1,3854.0,1,0,22,BankA,normal,0,0,0.02,flagged by model (no single rule dominates)
+ACC0030,5,8,5,9,8127.66,10187.029999999999,1.2532237785809714,1,2653.0,1,0,13,BankD,normal,0,0,0.0,passes through ~125% of incoming money
+ACC0031,77,14,80,14,38473.85,47948.04000000001,1.246217724045708,3,592.5,12,0,91,BankA,hub,0,0,0.01,passes through ~125% of incoming money
+ACC0032,4,9,4,9,9523.779999999999,9995.66,1.0494373623327784,1,4969.0,0,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0033,6,8,6,8,15476.57,10825.91,0.6994579898524123,1,2378.5,1,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0034,8,9,8,9,27763.48,12764.670000000002,0.4597482106634089,1,6745.5,1,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0035,5,7,5,7,3895.24,7597.25,1.9498927170810834,2,3354.0,0,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0036,2,12,2,13,1760.1100000000001,11093.9,6.299379368693607,1,5072.0,0,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0037,5,7,5,7,17676.11,9834.91,0.5563641341825671,1,2726.0,1,0,12,BankA,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0038,6,6,6,6,22423.41,14249.14,0.6354298730713539,1,5646.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0039,5,12,5,12,41384.51999999999,21097.170000000002,0.5097717752489278,1,2510.0,5,0,17,BankA,normal,0,0,0.2,flagged by model (no single rule dominates)
+ACC0040,5,7,5,7,9196.7,18095.73,1.967419028670211,1,4491.0,0,0,12,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0041,5,11,5,12,5819.47,33278.380000000005,5.717472987576605,1,5278.5,1,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0042,6,8,6,9,10767.64,12888.47,1.1968521558896945,1,9358.0,0,0,14,BankB,normal,0,0,0.0,passes through ~120% of incoming money
+ACC0043,5,8,5,9,6736.0199999999995,21986.789999999997,3.263577961769447,1,4504.0,1,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0044,8,8,8,8,7752.75,14205.81,1.832121231662099,1,2846.0,0,0,16,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0045,3,8,3,8,6154.929999999999,6673.639999999999,1.0840993968417445,1,4462.5,0,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0046,5,9,6,10,8097.29,10843.429999999998,1.3389777348057428,1,3409.0,0,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0047,76,11,80,11,36226.909999999996,33991.6,0.9382710733244066,2,446.0,10,0,87,BankA,hub,0,0,0.005,passes through ~94% of incoming money
+ACC0048,7,8,7,8,14086.94,10163.36,0.7214227204261233,1,1128.0,1,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0049,3,10,3,10,6303.889999999999,13693.730000000001,2.171922111250157,1,5228.5,2,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0050,12,12,12,12,17791.690000000002,38842.130000000005,2.1830386523903917,2,3561.0,4,0,24,BankD,normal,0,0,0.065,flagged by model (no single rule dominates)
+ACC0051,2,9,2,9,3461.9300000000003,17588.949999999997,5.079210379649602,1,9503.0,0,0,11,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0052,4,6,4,7,7362.070000000001,4284.56,0.5818985830638579,1,4141.0,0,0,10,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0053,6,9,6,9,18297.75,17118.5,0.9355010588154928,1,3512.0,1,0,15,BankC,normal,0,0,0.0,passes through ~94% of incoming money
+ACC0054,7,6,7,7,14551.65,9305.739999999998,0.639453295447908,1,5987.5,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0055,9,8,9,8,19535.81,12780.780000000002,0.6541897065078691,2,3598.0,0,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0056,6,13,6,13,15203.36,33592.96,2.209429400514063,1,4324.0,4,0,19,BankC,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0057,7,9,7,9,16117.15,14771.17,0.9164308558984747,1,3292.0,0,0,16,BankB,normal,0,0,0.0,passes through ~92% of incoming money
+ACC0058,7,12,7,12,20502.750000000004,20733.379999999997,1.0111994147412056,1,13078.0,2,0,19,BankC,normal,0,0,0.005,passes through ~101% of incoming money
+ACC0059,8,6,8,6,7482.839999999999,4669.07,0.6238869350493864,1,2283.0,0,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0060,4,6,4,6,7653.38,10523.710000000001,1.3748611905863048,1,12535.0,0,0,10,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0061,3,7,3,7,8814.53,9504.830000000002,1.078191555130548,1,2429.0,2,0,10,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0062,10,8,10,8,19853.690000000002,17516.690000000002,0.8822444470298957,1,682.0,0,0,18,BankB,normal,0,0,0.035,passes through ~88% of incoming money
+ACC0063,6,6,6,7,5561.91,7201.21,1.2945041354255238,1,3707.0,1,0,12,BankD,normal,0,0,0.0,passes through ~129% of incoming money
+ACC0064,8,5,8,5,13615.31,6564.08,0.48207480587618823,1,4699.0,0,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0065,9,5,9,6,28645.47,5511.32,0.19239089493400058,1,365.0,1,0,14,BankC,normal,0,0,0.03,flagged by model (no single rule dominates)
+ACC0066,5,13,6,13,14472.380000000001,19328.1,1.3354240681858693,1,4501.0,1,0,18,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0067,71,11,80,11,53729.98,34303.67,0.6384337304102772,4,450.0,9,0,82,BankC,hub,0,0,0.01,flagged by model (no single rule dominates)
+ACC0068,7,7,7,7,14130.04,21867.66,1.5474911966847449,1,4977.5,0,0,14,BankA,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0069,6,9,6,9,9528.840000000002,13742.66,1.4420661836924855,1,3090.0,0,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0070,7,7,7,7,14238.11,8803.310000000001,0.6182486124483905,1,4185.5,4,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0071,7,10,7,10,15198.490000000002,6499.699999999999,0.4276261900892726,1,838.0,2,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0072,10,7,10,7,10108.220000000001,16795.67,1.6614209602719099,1,5036.0,1,0,17,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0073,4,9,4,9,11718.96,25055.809999999998,2.1378750439421292,1,4928.0,0,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0074,11,7,11,7,25587.09,17359.73,0.6784300821202364,2,1545.0,0,0,18,BankA,normal,0,0,0.095,flagged by model (no single rule dominates)
+ACC0075,13,8,13,8,18840.210000000003,10288.45,0.5460610013900381,2,2726.5,6,0,21,BankB,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0076,6,9,7,9,28156.2,18629.57,0.6616272214566788,1,1868.0,1,0,15,BankC,normal,0,0,0.04,flagged by model (no single rule dominates)
+ACC0077,6,6,6,6,12694.560000000001,6529.33,0.5143002750567914,1,5719.5,0,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0078,5,11,5,11,10169.76,21861.34,2.1494303277237887,1,5617.0,0,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0079,11,4,11,4,19144.560000000005,3997.04,0.20877111977920723,1,1371.0,0,0,15,BankD,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0080,5,13,5,13,6078.780000000001,27384.24,4.5041498212106355,1,1487.0,1,0,18,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0081,10,4,10,5,14865.77,5693.889999999999,0.3829944231329333,1,2141.0,0,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0082,5,9,5,9,11181.3,33875.72,3.029405399604733,1,6239.0,0,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0083,7,16,7,16,25073.910000000003,25950.010000000002,1.0348994273558707,1,4721.5,2,0,23,BankB,normal,0,0,0.04,passes through ~103% of incoming money
+ACC0084,3,9,3,9,1461.5500000000002,13324.44,9.110416737889302,1,10293.0,0,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0085,11,5,11,5,9866.17,5451.98,0.5525373536687824,2,2893.0,3,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0086,4,5,4,5,3838.0699999999997,6740.89,1.7558653528067998,1,4036.0,1,0,9,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0087,16,10,16,10,125973.91,64392.91,0.5111566263472623,8,1700.0,1,0,26,BankD,mule,1,1,0.77,8 inbound transfers within 2 hours
+ACC0088,4,10,4,10,5736.719999999999,20697.239999999998,3.607223775297505,1,9773.5,1,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0089,6,7,6,7,8953.359999999999,14833.250000000002,1.6565393841659264,1,4832.0,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0090,74,8,80,8,46731.57,21709.88,0.4645556621431263,3,1530.5,6,0,82,BankB,hub,0,0,0.165,flagged by model (no single rule dominates)
+ACC0091,4,9,4,9,25582.39,15183.310000000001,0.593483115411992,1,9134.0,0,0,13,BankD,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0092,9,12,9,12,14662.82,19900.8,1.357136135058941,1,4869.5,1,0,21,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0093,16,6,16,6,110297.43,65470.96,0.5935801624737542,10,7275.5,0,0,22,BankA,mule,1,1,0.975,10 inbound transfers within 2 hours
+ACC0094,5,6,5,7,6057.28,8707.900000000001,1.437355156909222,1,10867.0,0,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0095,4,6,4,6,5507.26,5467.47,0.9925947576911766,1,12841.5,3,0,10,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0096,10,7,10,7,12547.52,4434.71,0.35340502306248067,2,2923.0,5,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0097,7,12,7,12,11223.289999999999,23985.95,2.136968128941786,1,3077.0,2,0,19,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0098,4,8,4,8,1833.12,7533.94,4.107659258936166,1,12261.0,0,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0099,6,13,6,14,10301.02,18971.43,1.8415252542705216,1,2128.0,1,0,19,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0100,7,9,7,9,8428.720000000001,6325.94,0.7504329918431453,1,4688.0,1,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0101,4,7,4,7,5703.379999999999,14104.160000000002,2.472514103197894,1,4617.0,1,0,11,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0102,7,7,7,7,9258.83,30372.17,3.2799921812819455,1,5898.0,0,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0103,6,6,6,6,9201.599999999999,18489.25,2.0091332884184907,1,3122.0,0,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0104,5,8,5,8,13704.029999999999,12190.02,0.8894559150910287,1,4852.0,0,0,13,BankA,normal,0,0,0.0,passes through ~89% of incoming money
+ACC0105,4,8,4,9,3140.64,5027.07,1.6001419640697214,1,7804.5,0,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0106,6,8,6,9,7524.280000000001,11667.630000000003,1.5504579231603344,1,15343.0,2,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0107,5,6,5,6,9580.54,25279.989999999998,2.638405726010641,1,8350.5,0,0,11,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0108,1,8,1,8,7163.8,23964.58,3.3447660786065208,1,99999.0,0,0,9,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0109,4,9,4,9,4491.98,21906.87,4.875799580679193,1,6637.5,1,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0110,6,12,6,12,7001.8,29156.9,4.163605986176958,1,2041.0,3,0,18,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0111,5,10,5,10,6474.9,24123.98,3.725193409410275,1,6083.5,2,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0112,5,7,5,8,10559.64,9895.56,0.9370227561965941,1,7798.0,1,0,12,BankA,normal,0,0,0.0,passes through ~94% of incoming money
+ACC0113,8,4,8,4,13580.939999999999,16554.54,1.2188641681527088,2,1904.5,0,0,12,BankC,normal,0,0,0.005,passes through ~122% of incoming money
+ACC0114,1,3,1,3,239.08,3380.9799999999996,14.082722425858044,1,99999.0,0,0,4,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0115,6,9,6,10,12234.47,8054.63,0.6583016426831172,1,8834.0,1,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0116,7,9,7,9,9487.740000000002,18519.07,1.9516890546057746,1,2313.0,0,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0117,7,5,7,6,6829.26,8657.54,1.2675271512358242,1,3756.0,0,0,12,BankB,normal,0,0,0.0,passes through ~127% of incoming money
+ACC0118,5,6,5,7,4944.98,5920.14,1.1969599553576846,1,2691.0,0,0,11,BankB,normal,0,0,0.0,passes through ~120% of incoming money
+ACC0119,10,5,10,5,22562.88,14891.64,0.659976918863245,1,986.0,1,0,15,BankC,normal,0,0,0.095,flagged by model (no single rule dominates)
+ACC0120,7,10,7,10,18624.09,18716.61,1.0049138017588104,1,1017.0,2,0,17,BankB,normal,0,0,0.0,passes through ~100% of incoming money
+ACC0121,15,8,15,8,101822.43000000001,73884.93,0.7256181607710522,8,2836.5,1,0,23,BankA,mule,1,1,0.99,8 inbound transfers within 2 hours
+ACC0122,5,9,5,9,7177.43,12952.929999999998,1.8044238085486657,1,4157.0,0,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0123,8,5,8,6,11139.83,6737.2300000000005,0.6047332200563155,2,3905.0,0,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0124,8,8,8,8,8061.76,9923.3,1.230757209689982,1,2225.5,2,0,16,BankA,normal,0,0,0.0,passes through ~123% of incoming money
+ACC0125,8,5,8,6,12652.830000000002,17234.66,1.3620113436011072,2,2479.0,1,0,13,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0126,7,7,7,7,33425.93,5447.409999999999,0.1629647113868967,2,4574.0,3,0,14,BankC,normal,0,0,0.05,flagged by model (no single rule dominates)
+ACC0127,4,8,4,8,9386.43,11997.25,1.2780121929005064,1,2793.0,1,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0128,5,12,5,12,6221.83,9494.199999999999,1.5257045427884097,1,6185.0,1,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0129,6,9,6,10,6912.8099999999995,10500.52,1.5187747421465156,1,4377.5,0,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0130,6,8,6,8,19364.93,5460.870000000001,0.2819833594358753,1,8412.5,0,0,14,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0131,3,7,3,7,2941.62,5050.349999999999,1.7162766514194832,1,1633.0,1,0,10,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0132,7,6,7,6,16570.0,7506.889999999999,0.45301369863013696,1,2867.5,1,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0133,17,7,18,7,98361.68000000001,64106.24,0.6517333606607708,11,3408.0,2,0,24,BankD,mule,1,1,0.98,11 inbound transfers within 2 hours
+ACC0134,11,8,11,8,11185.009999999998,36846.28,3.293960938708262,1,1089.0,2,0,19,BankA,normal,0,0,0.015,flagged by model (no single rule dominates)
+ACC0135,5,7,5,7,8011.280000000001,10894.87,1.3597715007463544,1,8116.0,3,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0136,6,10,6,10,3810.8,25070.55,6.577089563985518,1,1964.0,0,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0137,2,10,2,10,977.22,13871.35,14.180194639242707,1,12652.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0138,6,11,6,12,5544.240000000001,26700.44,4.815019728632123,1,7690.0,3,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0139,6,12,6,12,8975.56,26494.529999999995,2.951523746290338,1,7234.0,0,0,18,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0140,6,8,6,8,10226.38,18057.600000000002,1.7656134806763808,1,8166.0,1,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0141,8,7,8,7,11888.869999999999,22915.85,1.9273423510938303,1,3989.0,1,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0142,5,8,5,9,4949.26,7976.17,1.6112628427597742,1,2501.5,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0143,5,11,5,13,8624.76,9513.89,1.1029625215633172,1,5000.0,0,0,16,BankC,normal,0,0,0.0,passes through ~110% of incoming money
+ACC0144,7,8,7,8,17004.71,13966.340000000002,0.8212735604688074,1,1947.0,3,0,15,BankD,normal,0,0,0.0,passes through ~82% of incoming money
+ACC0145,11,7,12,7,42423.450000000004,53944.11000000001,1.271533514282448,6,9602.0,1,0,18,BankC,mule,1,1,0.85,6 inbound transfers within 2 hours; passes through ~127% of incoming money
+ACC0146,6,6,6,6,9931.59,9164.94,0.9227140151763035,1,4424.0,1,0,12,BankD,normal,0,0,0.0,passes through ~92% of incoming money
+ACC0147,7,7,7,7,5636.049999999999,18603.260000000002,3.3001765107636096,1,1312.0,0,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0148,6,7,6,9,6691.45,12601.94,1.8830084647625311,1,3564.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0149,5,9,5,9,5583.03,6216.96,1.1133464540842366,1,3395.5,0,0,14,BankB,normal,0,0,0.0,passes through ~111% of incoming money
+ACC0150,4,7,4,7,5121.049999999999,9856.310000000001,1.9242900791675213,1,4116.0,0,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0151,5,6,5,6,6217.91,11699.710000000001,1.8813119984048654,1,6314.5,0,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0152,7,8,7,9,27705.800000000003,22306.11,0.8050770929880029,1,2488.0,0,0,15,BankC,normal,0,0,0.095,passes through ~81% of incoming money
+ACC0153,4,9,4,9,4400.4400000000005,11188.51,2.5420112508633537,2,11871.0,1,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0154,3,10,3,10,3695.5600000000004,18191.95,4.921318739584911,1,4970.5,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0155,6,5,6,5,28199.719999999998,5880.77,0.20853261902532988,1,5082.0,0,0,11,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0156,7,12,7,12,8114.950000000001,21060.109999999997,2.594903862147992,1,4485.0,2,0,19,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0157,6,9,6,9,9509.48,18583.71,1.9540244025538143,1,9897.0,2,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0158,12,5,13,5,57901.10999999999,33528.75,0.5790592087231364,7,1483.0,0,0,17,BankA,mule,1,1,0.87,7 inbound transfers within 2 hours
+ACC0159,8,10,8,10,17035.29,16079.19,0.9438199279303181,1,1948.0,1,0,18,BankB,normal,0,0,0.0,passes through ~94% of incoming money
+ACC0160,8,6,8,6,5453.4400000000005,8564.5,1.5701886903146793,1,4836.0,0,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0161,13,6,13,6,28352.74,4711.86,0.16618125157386643,1,1790.0,2,0,19,BankA,normal,0,0,0.03,flagged by model (no single rule dominates)
+ACC0162,9,13,9,14,18275.05,23771.169999999995,1.300673285529422,1,2653.5,5,0,22,BankC,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0163,6,10,6,10,7584.46,18366.53,2.4212809770271018,1,2316.0,0,0,16,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0164,1,10,1,10,340.39,20174.019999999997,59.09376373063065,1,11963.0,0,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0165,8,11,8,11,12350.599999999999,12772.29,1.0340595550374043,1,2673.0,3,0,19,BankC,normal,0,0,0.0,passes through ~103% of incoming money
+ACC0166,8,7,8,8,11990.73,17247.62,1.4382928901834848,1,2566.5,2,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0167,10,7,10,8,13103.68,6611.9400000000005,0.5045479935412387,1,5643.0,1,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0168,6,6,6,6,10256.78,3765.3399999999997,0.3670716275841361,1,3911.0,2,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0169,16,9,16,9,97427.78,53512.719999999994,0.5492496159758954,7,1945.5,0,0,25,BankD,mule,1,1,0.945,7 inbound transfers within 2 hours
+ACC0170,10,5,10,5,13747.610000000002,5222.389999999999,0.3798485810565576,1,6310.0,0,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0171,6,6,6,6,8953.999999999998,7567.55,0.845064209938582,1,3667.5,1,0,12,BankD,normal,0,0,0.0,passes through ~85% of incoming money
+ACC0172,5,3,5,3,6885.0599999999995,3121.19,0.45326209762912323,1,5258.0,0,0,8,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0173,9,10,9,10,14472.920000000002,8744.939999999999,0.604186011806062,1,3662.0,3,0,19,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0174,13,6,13,6,50973.69999999999,48650.78,0.9544103251220706,8,6162.0,0,0,19,BankA,mule,1,1,0.98,8 inbound transfers within 2 hours; passes through ~95% of incoming money
+ACC0175,8,5,9,5,20087.309999999998,7760.51,0.3863197053410666,1,3356.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0176,8,7,8,7,10366.76,9935.46,0.9583034329498367,1,979.0,2,0,15,BankD,normal,0,0,0.0,passes through ~96% of incoming money
+ACC0177,11,7,11,7,36009.86,44812.74999999999,1.2444232101093946,6,4376.0,0,0,18,BankC,mule,1,1,0.595,6 inbound transfers within 2 hours; passes through ~124% of incoming money
+ACC0178,6,7,6,7,14421.949999999999,17745.47,1.2303634138647088,1,6652.0,0,0,13,BankD,normal,0,0,0.005,passes through ~123% of incoming money
+ACC0179,16,8,16,8,88599.29000000001,44087.28,0.49759746836043084,6,972.5,2,0,24,BankD,mule,1,1,0.885,6 inbound transfers within 2 hours
+ACC0180,5,7,5,7,4177.77,12765.57,3.0548630338592453,1,9012.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0181,10,5,11,5,20455.25,10602.099999999999,0.5182816987473265,1,799.0,2,0,15,BankA,normal,0,0,0.015,flagged by model (no single rule dominates)
+ACC0182,15,5,15,5,51942.45,60237.520000000004,1.1596749927084167,9,2276.0,1,0,20,BankA,mule,1,1,0.97,9 inbound transfers within 2 hours; passes through ~116% of incoming money
+ACC0183,7,9,7,10,11613.7,9721.26,0.8369790007490507,1,4439.5,0,0,16,BankA,normal,0,0,0.0,passes through ~84% of incoming money
+ACC0184,16,9,16,9,65204.380000000005,75969.06,1.1650734954692388,12,2970.0,2,0,25,BankD,mule,1,1,0.9,12 inbound transfers within 2 hours; passes through ~117% of incoming money
+ACC0185,7,12,7,12,13753.53,16227.470000000001,1.1797909488728442,1,2146.0,1,0,19,BankC,normal,0,0,0.0,passes through ~118% of incoming money
+ACC0186,2,7,2,7,3392.0200000000004,7350.990000000001,2.166503586775203,1,7328.0,0,0,9,BankA,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0187,14,10,14,10,24897.89,26582.03,1.067598997385024,2,1865.0,1,0,24,BankB,normal,0,0,0.215,passes through ~107% of incoming money
+ACC0188,4,7,4,7,5555.080000000001,6556.44,1.1800478034873505,1,3247.0,1,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0189,9,5,9,5,9170.61,2531.95,0.27606385356551355,1,2008.0,3,0,14,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0190,7,7,7,7,8582.119999999999,18730.79,2.1822822004119717,1,4301.0,2,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0191,6,8,6,9,3882.75,8768.25,2.2576762149983907,1,2908.0,1,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0192,4,10,4,10,3093.23,7848.7699999999995,2.5365826069813813,1,8546.0,1,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0193,4,8,4,8,13132.59,12834.18,0.977202729794367,1,16523.0,1,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0194,4,14,4,14,14325.31,24956.480000000007,1.7420033490829117,1,6521.0,2,0,18,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0195,7,5,7,5,9379.369999999999,9240.83,0.9851242541605503,1,2784.0,1,0,12,BankD,normal,0,0,0.0,passes through ~99% of incoming money
+ACC0196,14,3,14,3,44214.869999999995,27620.78,0.6246802335903376,7,249.0,1,0,17,BankB,mule,1,1,0.815,7 inbound transfers within 2 hours
+ACC0197,4,7,4,7,8915.77,14964.139999999998,1.678201860090593,1,7582.0,1,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0198,4,12,4,12,12238.39,30202.53,2.467649940070543,1,2873.0,0,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0199,8,3,8,3,12514.0,3964.59,0.31678705553336,1,1025.0,1,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0200,5,7,5,7,4985.26,7648.9400000000005,1.5340034414571242,1,3765.0,0,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0201,6,5,6,5,8101.709999999999,10291.5,1.2701306106228658,1,13174.0,0,0,11,BankA,normal,0,0,0.0,passes through ~127% of incoming money
+ACC0202,10,4,10,4,29717.78,18062.74,0.6077887450292375,1,2925.0,1,1,14,BankA,mule,1,1,0.51,circular flow A->B->C->A completed within 2 hours
+ACC0203,15,7,15,7,32762.45,7443.66,0.22719402260750926,1,2060.0,5,0,22,BankB,normal,0,0,0.02,flagged by model (no single rule dominates)
+ACC0204,9,10,10,11,13389.010000000002,32638.100000000006,2.4374963125494307,1,3117.5,2,0,19,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0205,9,3,9,3,28761.589999999997,2031.59,0.07063306885784626,1,3669.5,0,0,12,BankD,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0206,5,6,5,6,7466.02,11522.789999999999,1.5431577791408082,1,7007.0,0,0,11,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0207,11,9,11,9,24044.559999999998,15419.01,0.6412414599618392,1,2557.5,0,0,20,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0208,10,7,10,7,10930.220000000001,13425.72,1.2281995971172475,1,2883.0,3,0,17,BankB,normal,0,0,0.0,passes through ~123% of incoming money
+ACC0209,6,7,6,7,21320.960000000006,4137.42,0.19404501274742092,1,4779.0,0,0,13,BankD,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0210,7,10,7,10,5409.579999999999,13647.61,2.5223931630250367,1,4752.0,3,0,17,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0211,6,12,6,12,9476.41,13880.449999999999,1.464582623311643,1,8446.0,1,0,18,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0212,7,7,7,7,8273.37,17875.63,2.1603614535003874,1,5512.5,0,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0213,9,3,9,3,88429.01000000001,17243.01,0.19499047891094887,1,614.0,2,1,12,BankA,mule,1,1,0.67,circular flow A->B->C->A completed within 2 hours
+ACC0214,3,9,3,9,6007.52,16005.859999999999,2.6638606512086165,1,11429.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0215,5,8,5,8,7155.6,15515.489999999998,2.1679973730542432,1,6735.0,0,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0216,8,12,8,13,12241.27,28361.78,2.3167092377475744,1,5100.0,2,0,20,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0217,8,8,8,8,19079.7,21270.760000000002,1.1147788079053704,1,8018.5,2,0,16,BankC,normal,0,0,0.055,passes through ~111% of incoming money
+ACC0218,6,7,6,7,5895.65,17077.489999999998,2.8961342457157877,1,4062.0,0,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0219,11,9,11,9,31081.6,14471.75,0.46559007290252424,1,1584.0,1,0,20,BankD,normal,0,0,0.14,flagged by model (no single rule dominates)
+ACC0220,5,2,5,3,12310.39,2727.3999999999996,0.2215346926707707,1,4342.0,0,0,7,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0221,3,6,3,7,7072.789999999999,12247.669999999998,1.7314155495144752,1,5936.5,0,0,9,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0222,7,8,7,8,5686.7699999999995,13211.149999999998,2.3227292946093105,1,2162.0,2,0,15,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0223,8,7,8,7,14576.58,9131.03,0.6263748852690227,1,2106.5,0,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0224,8,10,8,10,8189.289999999999,11330.62,1.3834210998633751,1,4545.0,0,0,18,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0225,3,8,3,8,9588.92,24189.03,2.5223390810350867,1,5987.5,3,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0226,1,9,1,9,1985.36,11740.679999999998,5.910650637346704,1,99999.0,0,0,10,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0227,8,5,8,5,22588.440000000002,24337.3,1.0773750920784224,1,742.0,1,1,13,BankA,mule,1,0,0.415,circular flow A->B->C->A completed within 2 hours; passes through ~108% of incoming money
+ACC0228,3,4,3,4,7751.6900000000005,6563.88,0.8466583856700061,1,9810.5,0,0,7,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0229,7,14,7,14,15992.92,24314.82,1.5202539464996698,1,5247.0,2,0,21,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0230,3,6,3,6,2263.4700000000003,8105.009999999999,3.5792083798858005,1,9057.0,3,0,9,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0231,5,13,5,13,6456.210000000001,30716.179999999997,4.756881067829603,1,7251.5,0,0,18,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0232,8,5,8,5,10040.61,6478.759999999999,0.6451913587562152,1,1599.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0233,8,8,8,8,12430.26,15659.880000000001,1.25971784034764,1,3851.0,1,0,16,BankB,normal,0,0,0.0,passes through ~126% of incoming money
+ACC0234,8,9,9,10,26088.37,14262.92,0.5466946882964211,1,6899.0,4,0,17,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0235,5,9,5,9,3961.98,13613.78,3.4352381288828107,1,5014.5,1,0,14,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0236,6,7,6,7,11116.6,7711.42,0.6936227243289919,1,9664.0,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0237,5,4,5,4,20589.14,2426.01,0.11782387103730234,1,2517.5,1,0,9,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0238,4,5,4,6,14467.0,9094.439999999999,0.6285899917058335,2,3407.5,0,0,9,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0239,8,5,8,5,14774.95,11413.869999999999,0.7724626842944108,1,11059.0,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0240,7,8,7,8,7162.96,14674.329999999998,2.048354541343056,2,2861.0,0,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0241,6,6,6,6,7718.210000000001,6401.239999999999,0.829261025415813,1,8802.0,0,0,12,BankA,normal,0,0,0.0,passes through ~83% of incoming money
+ACC0242,4,10,4,10,9560.740000000002,25409.129999999997,2.657375122101207,1,6855.0,1,0,14,BankD,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0243,7,3,7,3,8394.099999999999,11840.6,1.4104179819180238,1,925.0,0,0,10,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0244,4,5,4,5,9112.18,9617.460000000001,1.0553352397297102,1,5809.0,0,0,9,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0245,4,10,4,10,11958.82,19844.030000000002,1.6592248043866884,1,9658.0,1,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0246,7,9,7,9,21096.9,11463.67,0.5433559738172993,1,3967.0,1,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0247,9,9,9,9,13164.269999999999,6621.920000000001,0.5029839874153741,1,1682.0,1,0,18,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0248,6,6,6,7,9180.02,6221.009999999999,0.6775946463464843,1,4376.0,0,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0249,75,11,80,11,47273.96,43780.36,0.9260792605641549,3,594.0,13,0,86,BankD,hub,0,0,0.02,passes through ~93% of incoming money
+ACC0250,5,11,5,11,7465.17,14587.189999999999,1.9537714785492426,1,2562.0,2,0,16,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0251,9,14,9,14,26133.02,28813.59,1.1025318722492752,1,3362.5,2,0,23,BankC,normal,0,0,0.09,passes through ~110% of incoming money
+ACC0252,3,5,3,5,3665.6,7665.1,2.09051982763323,1,7168.0,0,0,8,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0253,15,4,15,5,30996.100000000002,7415.369999999999,0.2392278632517235,2,2231.0,1,0,19,BankC,normal,0,0,0.045,flagged by model (no single rule dominates)
+ACC0254,9,7,9,7,11555.28,21393.0,1.851201251613841,3,1908.0,3,0,16,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0255,15,10,15,11,31870.680000000008,23547.940000000002,0.7388358567857106,1,1229.0,2,0,25,BankA,normal,0,0,0.135,flagged by model (no single rule dominates)
+ACC0256,2,6,2,6,17671.47,21621.57,1.2234605575791047,1,27537.0,1,1,8,BankD,mule,1,0,0.225,circular flow A->B->C->A completed within 2 hours
+ACC0257,8,12,8,12,10671.36,26226.32,2.457405859622426,1,2287.0,2,0,20,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0258,6,9,6,9,5363.8,17971.28,3.349850879809126,1,1876.0,0,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0259,4,7,4,7,5067.110000000001,8368.15,1.6511381955008866,1,4041.0,0,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0260,7,6,7,6,11546.669999999998,6091.219999999999,0.527484765324953,1,1419.0,0,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0261,10,4,10,4,14691.76,8559.359999999999,0.5825563066435441,1,1835.5,2,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0262,2,5,2,5,7186.76,7139.14,0.9932357229512393,1,99999.0,0,0,7,BankC,normal,0,0,0.05,flagged by model (no single rule dominates)
+ACC0263,4,3,4,3,10586.390000000001,1085.48,0.1025257405271743,1,9777.0,1,0,7,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0264,7,9,7,9,11313.64,24588.550000000003,2.1731623807739355,1,5018.5,2,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0265,7,7,7,7,10843.61,5976.539999999999,0.5511069554368483,1,4618.0,2,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0266,8,12,8,13,30700.67,29393.62,0.9573948257537782,2,2083.5,1,0,20,BankC,normal,0,0,0.245,passes through ~96% of incoming money
+ACC0267,11,12,11,12,20917.410000000003,23059.300000000003,1.1023447766823578,1,2780.0,2,0,23,BankB,normal,0,0,0.005,passes through ~110% of incoming money
+ACC0268,4,7,4,7,5846.63,17362.47,2.969146474725658,1,6503.0,0,0,11,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0269,9,10,9,11,15557.179999999998,75059.53,4.824441547790294,2,3461.0,1,0,19,BankC,normal,0,0,0.035,flagged by model (no single rule dominates)
+ACC0270,8,6,8,6,22448.08,7359.239999999999,0.32781922466310415,2,2950.5,4,0,14,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0271,9,5,9,5,30511.710000000003,7514.48,0.24627376591590844,1,1436.0,1,0,14,BankC,normal,0,0,0.05,flagged by model (no single rule dominates)
+ACC0272,2,9,2,9,8051.5,15459.67,1.9198596709096554,1,888.5,1,0,11,BankA,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0273,4,9,4,9,5723.03,5936.94,1.0371958218248332,1,9627.0,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0274,6,9,6,9,6085.669999999999,14259.9,2.34280813646871,1,3914.0,0,0,15,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0275,6,9,6,9,15064.070000000002,8401.560000000001,0.5576847634959545,1,8159.0,1,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0276,5,6,5,6,9084.439999999999,8408.21,0.9254598566497605,1,15570.5,2,0,11,BankA,normal,0,0,0.0,passes through ~93% of incoming money
+ACC0277,7,6,7,6,28924.230000000003,5992.610000000001,0.20717588071036946,1,2633.5,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0278,8,9,8,9,12065.830000000002,57359.00000000001,4.75344394509577,1,2645.0,4,0,17,BankC,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0279,4,8,4,8,6888.41,6705.56,0.9733141154322359,1,6321.0,0,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0280,7,7,8,7,10644.869999999999,5795.97,0.5444336630073447,1,5131.0,0,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0281,8,12,8,12,34333.57,26261.86,0.7648809931215099,2,4140.5,3,0,20,BankC,normal,0,0,0.2,flagged by model (no single rule dominates)
+ACC0282,6,7,6,7,5797.4,9631.91,1.6611323813465784,1,2600.0,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0283,2,13,2,13,5045.66,20866.569999999996,4.1347287116627625,1,6907.5,1,0,15,BankC,normal,0,0,0.015,flagged by model (no single rule dominates)
+ACC0284,2,5,2,5,1393.27,14768.240000000002,10.592094787953554,1,99999.0,0,0,7,BankD,normal,0,0,0.02,flagged by model (no single rule dominates)
+ACC0285,6,6,6,6,3929.4700000000003,6281.860000000001,1.5982465201362688,1,1930.0,0,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0286,3,9,3,9,4827.99,9331.21,1.9323316055738362,1,17907.0,2,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0287,8,7,8,7,7846.74,17369.9,2.2133633377252564,1,1258.0,0,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0288,5,8,5,9,6002.44,7485.33,1.246840144983543,1,5861.0,1,0,13,BankD,normal,0,0,0.0,passes through ~125% of incoming money
+ACC0289,4,6,4,6,22761.18,11010.74,0.4837295900480534,1,3948.0,1,0,10,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0290,6,14,6,14,3968.94,34481.13,8.68555444162884,1,4084.5,0,0,20,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0291,5,8,5,8,17124.510000000002,7577.09,0.4424446337656513,2,10433.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0292,8,10,8,10,17593.379999999997,23593.889999999996,1.3409901343497184,1,5359.0,1,0,18,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0293,8,9,8,9,10838.83,11900.77,1.0978742286548775,2,4669.0,1,0,17,BankB,normal,0,0,0.0,passes through ~110% of incoming money
+ACC0294,2,6,2,6,1381.17,7462.65,5.399227301996136,1,4498.0,0,0,8,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0295,6,8,6,8,12792.390000000001,5412.030000000001,0.42303330079048634,1,1432.0,0,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0296,2,6,2,6,3644.36,14118.33,3.872959049312002,1,1289.0,1,0,8,BankD,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0297,8,8,8,8,16868.05,11354.380000000001,0.6730894745110129,1,4391.5,1,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0298,7,6,7,7,16834.97,14566.96,0.8652284364963824,1,3787.0,0,0,13,BankA,normal,0,0,0.0,passes through ~87% of incoming money
+ACC0299,8,4,8,4,19431.0,11728.75,0.6035791477974475,2,3464.0,2,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0300,7,4,7,4,8466.11,17782.469999999998,2.1001817621360765,1,6392.5,1,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0301,9,5,9,5,6902.14,8446.339999999998,1.2235504422625063,2,374.0,1,0,14,BankB,normal,0,0,0.015,passes through ~122% of incoming money
+ACC0302,7,6,7,6,10087.810000000001,8956.420000000002,0.8877578227759271,1,2749.5,0,0,13,BankA,normal,0,0,0.0,passes through ~89% of incoming money
+ACC0303,3,10,3,11,7229.33,10830.809999999998,1.4979689723705554,1,5251.0,0,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0304,68,14,80,14,49898.06,44593.93,0.8936827667695544,2,924.0,4,0,82,BankB,hub,0,0,0.115,passes through ~89% of incoming money
+ACC0305,4,10,4,10,11493.92,22132.96,1.9254557665473095,1,6438.5,0,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0306,8,7,8,7,9074.21,7233.9400000000005,0.7971099291366261,1,2040.0,0,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0307,7,8,7,8,9341.789999999999,23627.17,2.528920161964467,1,6122.0,0,0,15,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0308,5,9,5,9,2452.87,20710.310000000005,8.439856227102497,1,9550.0,1,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0309,7,7,8,7,11886.97,9543.04,0.8027476516175597,1,3683.0,1,0,14,BankC,normal,0,0,0.0,passes through ~80% of incoming money
+ACC0310,74,16,80,16,43944.37,60259.23999999999,1.3712306893763777,4,299.0,15,0,90,BankA,hub,0,0,0.015,flagged by model (no single rule dominates)
+ACC0311,6,9,6,9,6375.7699999999995,15698.080000000002,2.461760421028201,1,6374.0,0,0,15,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0312,6,7,6,9,13558.59,5087.5199999999995,0.3751971851656281,1,3750.5,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0313,7,9,7,9,12681.96,14186.68,1.1185622283757104,1,3926.5,0,0,16,BankB,normal,0,0,0.0,passes through ~112% of incoming money
+ACC0314,7,6,7,7,17009.23,12257.640000000003,0.720604012996885,1,2141.5,1,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0315,4,15,4,16,4975.0599999999995,26901.28,5.406140601198539,1,3688.5,0,0,19,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0316,9,7,9,8,22146.43,11367.66,0.5132721945616263,1,2903.0,3,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0317,8,4,8,4,19436.45,5138.5,0.2643608086451669,1,7618.0,1,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0318,6,13,6,13,12076.28,20377.03,1.6872201356596848,1,6922.0,2,0,19,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0319,7,11,7,11,6186.74,19675.070000000003,3.179685959655707,1,2262.0,0,0,18,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0320,3,7,3,7,3170.19,11613.97,3.6623381128220003,1,9568.0,0,0,10,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0321,8,11,8,11,20589.37,27599.559999999998,1.3404110756630405,1,3077.0,3,0,19,BankD,normal,0,0,0.045,flagged by model (no single rule dominates)
+ACC0322,4,7,4,7,2913.91,12219.29,4.191995636228906,1,8598.0,0,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0323,8,5,8,5,13119.359999999999,3721.9500000000007,0.28367742958272496,1,5770.0,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0324,8,6,9,6,19027.58,5227.08,0.2746962726593366,1,1933.0,0,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0325,4,9,4,9,8905.11,23538.89,2.643004633897403,1,8284.5,3,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0326,11,9,11,10,18200.91,22105.550000000003,1.2144632074326267,1,3612.0,1,0,20,BankB,normal,0,0,0.03,passes through ~121% of incoming money
+ACC0327,3,2,3,2,19211.68,7779.84,0.4049325757780799,1,1473.0,0,0,5,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0328,3,5,3,5,17463.32,12042.380000000001,0.6895418773819995,1,11444.0,0,0,8,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0329,6,6,7,7,12697.3,7903.56,0.6224108738965058,1,10659.0,0,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0330,9,10,9,10,16945.41,18568.379999999997,1.0957117171129458,1,5632.0,3,0,19,BankD,normal,0,0,0.02,passes through ~110% of incoming money
+ACC0331,12,9,12,9,25958.47,16156.689999999999,0.6223813506207946,2,1658.0,1,0,21,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0332,6,2,6,2,14805.009999999998,855.1500000000001,0.0577569514001409,1,13711.0,0,0,8,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0333,2,11,2,13,1846.9,20782.410000000003,11.246501434060287,1,6963.5,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0334,6,6,6,6,13491.99,19423.579999999998,1.4395311936049755,1,5548.5,0,0,12,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0335,6,9,6,10,7411.99,22602.96,3.0491016445455883,1,6986.5,5,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0336,8,8,8,8,8373.349999999999,14243.17,1.7008090180133386,1,5701.0,1,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0337,7,9,7,9,20740.28,15428.2,0.7438403030092647,1,4187.0,2,0,16,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0338,7,9,7,9,12824.509999999998,11576.02,0.902577753243341,1,3121.0,1,0,16,BankB,normal,0,0,0.0,passes through ~90% of incoming money
+ACC0339,5,12,5,13,9711.3,23657.859999999997,2.4358658608156665,2,6008.0,2,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0340,72,11,80,11,52238.43,37834.3,0.7242479483409372,4,396.0,13,0,83,BankA,hub,0,0,0.02,flagged by model (no single rule dominates)
+ACC0341,7,14,7,14,22376.430000000004,14823.03,0.66240984777966,1,3481.0,5,0,21,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0342,11,10,11,10,25382.84,15326.389999999998,0.6037853216849774,1,1071.5,3,0,21,BankD,normal,0,0,0.02,flagged by model (no single rule dominates)
+ACC0343,6,7,6,7,15775.2,10077.57,0.6387831036624789,1,944.0,1,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0344,4,11,5,11,13378.94,13702.300000000001,1.0240927836746652,1,2963.0,2,0,15,BankC,normal,0,0,0.0,passes through ~102% of incoming money
+ACC0345,5,3,5,3,4330.639999999999,1051.53,0.24275563066182787,1,1355.0,0,0,8,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0346,2,11,2,11,4536.96,15918.550000000001,3.5078647674285364,1,8550.5,0,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0347,10,11,10,11,15319.210000000001,23150.44,1.5111046127957775,2,1644.0,0,0,21,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0348,2,5,2,5,897.96,13439.6,14.950164634688974,1,2328.0,0,0,7,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0349,4,5,4,5,4397.28,3890.43,0.8845344089052993,1,11623.0,0,0,9,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0350,6,11,6,11,5817.8099999999995,16636.09,2.8590192840116795,2,7899.0,0,0,17,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0351,6,7,6,7,16022.25,6234.199999999999,0.38907212956173054,1,6419.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0352,5,7,5,8,7019.28,17891.31,2.548518007828748,1,14985.0,0,0,12,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0353,9,7,9,7,15945.970000000001,11829.809999999998,0.7418218006304644,1,2329.0,2,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0354,10,8,10,9,20285.579999999998,10897.06,0.5371560903809317,1,2512.0,2,0,18,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0355,10,7,10,7,20715.38,19113.19,0.9226124448383356,1,2381.0,2,0,17,BankA,normal,0,0,0.015,passes through ~92% of incoming money
+ACC0356,3,5,3,5,2584.33,4664.52,1.804226152947593,1,10835.5,1,0,8,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0357,11,7,12,7,26107.730000000003,12669.51,0.4852595281348422,2,8412.0,0,0,18,BankD,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0358,9,12,9,12,14831.25,8979.54,0.6054064622697164,1,1007.0,4,0,21,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0359,4,9,4,9,10008.009999999998,7043.179999999999,0.7036839807333592,1,3410.0,2,0,13,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0360,5,8,5,9,42510.340000000004,25650.07,0.6033700654931131,1,6953.5,2,1,13,BankD,mule,1,0,0.385,circular flow A->B->C->A completed within 2 hours
+ACC0361,7,6,7,6,12802.429999999998,10420.96,0.8139193950371112,1,1929.5,1,0,13,BankA,normal,0,0,0.0,passes through ~81% of incoming money
+ACC0362,9,13,9,13,26606.18,37823.68,1.4215591430583774,2,3364.0,4,1,22,BankD,mule,1,0,0.22,circular flow A->B->C->A completed within 2 hours
+ACC0363,7,5,7,5,11552.080000000002,2832.17,0.2451441520356476,2,3485.5,0,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0364,11,9,13,9,32343.91,14263.850000000002,0.44099210664058125,2,5709.0,2,0,20,BankC,normal,0,0,0.055,flagged by model (no single rule dominates)
+ACC0365,5,10,5,10,8470.17,6755.21,0.7974353011449422,1,6966.5,0,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0366,4,8,4,9,7709.04,8553.27,1.1093677853811394,1,12042.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0367,5,15,5,15,11600.359999999999,18199.6,1.568747112407511,1,2793.0,0,0,20,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0368,6,8,6,8,8097.84,25121.05,3.10180840712991,1,8609.0,3,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0369,6,7,6,7,19651.35,17718.809999999998,0.9016127842217343,1,8221.0,0,0,13,BankC,normal,0,0,0.025,passes through ~90% of incoming money
+ACC0370,6,5,6,6,11940.02,7341.200000000001,0.6147883514138659,1,4336.5,0,0,11,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0371,6,3,6,3,63244.619999999995,2974.51,0.04703108294297693,1,8044.0,0,0,9,BankA,normal,0,0,0.16,flagged by model (no single rule dominates)
+ACC0372,7,10,7,10,17115.86,11799.01,0.6893209385366241,2,14271.0,1,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0373,9,10,9,11,21231.460000000003,11680.26,0.5501133641603468,1,1598.0,1,0,19,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0374,7,6,7,6,7748.17,5884.17,0.75932906362875,2,7313.0,3,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0375,7,10,7,10,34326.630000000005,10298.49,0.30000585534160085,1,1656.0,2,0,17,BankC,normal,0,0,0.04,flagged by model (no single rule dominates)
+ACC0376,8,4,8,4,14262.400000000001,3084.7200000000003,0.21626821094549686,1,3176.0,0,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0377,6,9,6,9,11047.890000000001,7662.759999999999,0.693532110465395,1,7827.0,1,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0378,5,7,5,7,6521.620000000001,11698.490000000002,1.793526221058409,1,8637.0,1,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0379,6,10,6,10,10930.740000000002,21823.36,1.996329952962657,1,8134.5,2,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0380,12,7,12,7,15943.0,20958.829999999998,1.3145277220270948,2,1660.5,2,0,19,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0381,6,10,6,10,4131.09,18601.62,4.501746089751191,1,2898.0,2,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0382,5,12,5,12,8082.82,32151.150000000005,3.977222402280111,1,2929.5,2,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0383,8,11,9,11,129714.97,29669.579999999998,0.22872727236284013,1,5732.0,3,1,19,BankD,mule,1,0,0.485,circular flow A->B->C->A completed within 2 hours
+ACC0384,6,10,7,10,25182.589999999997,15972.9,0.6342582610342689,1,3859.0,1,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0385,8,12,8,12,10751.080000000002,17379.22,1.6163588812583238,1,2160.0,0,0,20,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0386,7,10,7,10,24217.9,17060.28,0.7044201016561444,2,2609.5,0,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0387,6,4,6,4,22863.489999999998,8420.91,0.3682964282168551,1,3902.5,1,0,10,BankD,normal,0,0,0.015,flagged by model (no single rule dominates)
+ACC0388,10,7,10,7,12619.339999999998,7431.409999999999,0.5888438821775007,2,2922.0,1,0,17,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0389,6,9,6,9,6587.97,7777.469999999999,1.180377206149064,1,3238.0,1,0,15,BankC,normal,0,0,0.0,passes through ~118% of incoming money
+ACC0390,11,10,11,10,18138.039999999997,20600.71,1.1357111511965354,1,2905.0,1,0,21,BankC,normal,0,0,0.02,passes through ~114% of incoming money
+ACC0391,3,6,3,6,8532.25,14534.73,1.703305305715876,1,2970.5,1,0,9,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0392,10,4,10,4,18169.23,5965.52,0.32831285019507184,1,3050.0,0,0,14,BankD,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0393,8,8,9,8,20878.04,12461.58,0.5968464067313439,1,5104.5,4,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0394,10,8,10,10,18522.38,21766.95,1.1751068109599867,2,2345.0,0,0,18,BankD,normal,0,0,0.025,passes through ~118% of incoming money
+ACC0395,5,4,5,4,11270.44,2623.65,0.23276972596225504,1,9130.0,0,0,9,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0396,4,4,4,4,3747.49,4203.04,1.121262161563723,1,99999.0,1,0,8,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0397,5,7,5,7,7732.24,13263.5,1.7151284584469124,1,376.0,1,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0398,9,3,9,3,10997.699999999999,2564.32,0.23314755380181298,1,4097.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0399,3,12,3,12,4358.75,9488.56,2.176400022937095,1,20204.0,4,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0400,4,9,4,9,4010.41,14818.14,3.693997871072765,1,8914.5,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0401,3,8,3,9,4039.77,25162.0,6.227030986668383,1,7258.0,0,0,11,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0402,6,11,6,11,7147.29,23122.77,3.2347274662891405,1,7790.5,0,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0403,4,8,4,8,2260.41,12637.33,5.588252461959574,1,1061.5,0,0,12,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0404,7,6,7,6,9202.83,10681.65,1.1605657644697913,1,2528.0,2,0,13,BankB,normal,0,0,0.0,passes through ~116% of incoming money
+ACC0405,6,15,6,15,14981.960000000001,31730.309999999998,2.1177597751045183,1,4973.0,1,0,21,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0406,8,14,8,14,19788.42,22633.600000000002,1.1437222515869594,1,4745.0,1,0,22,BankB,normal,0,0,0.0,passes through ~114% of incoming money
+ACC0407,10,3,10,4,10196.34,2538.0299999999997,0.24889137755532323,2,2918.5,2,0,13,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0408,11,6,11,6,17592.64,4750.02,0.26998506278405154,1,2970.0,2,0,17,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0409,7,8,7,8,15022.34,9110.509999999998,0.6064237379970099,1,1524.0,3,0,15,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0410,6,4,6,4,15000.029999999999,4459.37,0.29727092073010986,1,6777.5,3,0,10,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0411,4,9,4,9,3619.0699999999997,8945.78,2.4711621598477382,1,4231.0,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0412,10,7,10,7,17935.609999999997,37506.96,2.0910841011763095,2,4483.0,2,0,17,BankD,normal,0,0,0.065,flagged by model (no single rule dominates)
+ACC0413,4,9,4,10,6590.71,22634.370000000003,3.4337630144530027,1,4675.0,0,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0414,5,8,5,8,19657.55,15478.85,0.787385132677639,1,3410.0,3,0,13,BankD,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0415,9,6,9,6,100360.75,20200.22,0.20127409097589471,1,880.5,3,1,15,BankD,mule,1,1,0.73,circular flow A->B->C->A completed within 2 hours
+ACC0416,8,8,8,8,15404.3,7447.4400000000005,0.48343362349321345,1,3172.0,0,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0417,2,7,2,7,1498.53,9249.54,6.168292731722607,1,4150.0,0,0,9,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0418,5,10,5,11,3255.1600000000003,16172.410000000002,4.9667123237187365,1,5135.0,0,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0419,6,3,6,3,20181.529999999995,3587.9,0.1777725587426354,1,4203.0,1,0,9,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0420,4,7,4,7,6428.6900000000005,7216.099999999999,1.1223091626501431,1,5015.0,1,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0421,7,7,7,7,71707.98000000001,25123.219999999998,0.350349705155477,1,3882.0,2,1,14,BankB,mule,1,1,0.645,circular flow A->B->C->A completed within 2 hours
+ACC0422,9,9,9,10,27126.04,13411.070000000002,0.4943801461567499,1,2438.0,0,0,18,BankA,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0423,6,12,7,12,20378.010000000002,17310.829999999998,0.8494441094047256,1,3996.0,3,0,18,BankA,normal,0,0,0.0,passes through ~85% of incoming money
+ACC0424,5,6,5,7,11994.89,15708.380000000001,1.3094801636227076,1,4732.0,3,0,11,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0425,11,6,11,6,18312.0,6133.880000000001,0.3349467591328565,2,3424.0,0,0,17,BankB,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0426,8,15,8,15,11943.82,29960.650000000005,2.508254624180189,1,3170.0,3,0,23,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0427,8,6,8,6,16204.41,14754.859999999999,0.910489768540259,1,1272.0,0,0,14,BankD,normal,0,0,0.0,passes through ~91% of incoming money
+ACC0428,9,9,9,9,16831.83,11399.4,0.6772123285270509,2,4585.5,0,0,18,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0429,7,9,7,9,20138.800000000003,16668.739999999998,0.8276517145155362,1,2869.5,0,0,16,BankB,normal,0,0,0.005,passes through ~83% of incoming money
+ACC0430,8,5,8,5,15955.15,8312.48,0.5209577498331365,1,19638.0,1,0,13,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0431,6,7,6,7,7222.57,9002.52,1.246270196038801,1,1987.0,1,0,13,BankD,normal,0,0,0.0,passes through ~125% of incoming money
+ACC0432,1,10,1,10,396.75,9907.36,24.908510370835955,1,7256.0,0,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0433,9,12,9,12,19692.94,13176.81,0.6690794224010026,1,2128.0,2,0,21,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0434,7,10,7,10,7763.760000000001,9967.599999999999,1.2836971136261774,1,5174.0,0,0,17,BankC,normal,0,0,0.0,passes through ~128% of incoming money
+ACC0435,10,8,10,8,13395.08,7823.580000000001,0.5840201014027985,1,1628.5,3,0,18,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0436,8,8,8,8,8318.04,4404.860000000001,0.5294913836211871,1,1893.0,2,0,16,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0437,10,9,10,9,154529.81000000003,14593.87,0.09443987254062797,2,4273.0,2,0,19,BankD,mule,1,0,0.195,flagged by model (no single rule dominates)
+ACC0438,12,11,12,11,20412.33,17361.28,0.8504874021044091,1,914.0,3,0,23,BankB,normal,0,0,0.005,passes through ~85% of incoming money
+ACC0439,8,5,8,5,12286.6,7589.209999999999,0.6176315960806015,1,2195.0,1,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0440,7,3,7,3,14769.44,3538.16,0.23954330405864685,1,9753.0,1,0,10,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0441,6,10,6,11,8100.73,8497.7,1.048874746504759,1,3361.0,2,0,16,BankC,normal,0,0,0.0,passes through ~105% of incoming money
+ACC0442,4,9,4,9,6093.42,27051.539999999997,4.4387390432559615,1,6417.5,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0443,8,8,8,8,17715.5,9271.48,0.5233245844269466,1,4292.0,2,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0444,10,7,10,7,14199.970000000001,5797.63,0.4082559149128545,1,2535.0,1,0,17,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0445,3,10,3,10,8634.189999999999,9977.51,1.1554476508333924,1,6874.0,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0446,7,10,7,10,17444.49,8831.08,0.5062099144248742,1,3522.5,0,0,17,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0447,8,6,8,6,9611.52,3078.51,0.320260451993858,1,2517.5,0,0,14,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0448,4,3,4,3,10032.279999999999,4013.11,0.39997986700261534,1,8218.0,0,0,7,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0449,8,12,8,12,9649.380000000001,26626.08,2.759070627270636,1,2605.5,2,0,20,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0450,7,5,7,5,11072.72,5941.080000000001,0.536502638679685,1,2715.0,1,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0451,6,9,6,9,7400.21,16868.4,2.279140843186452,1,7815.0,1,0,15,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0452,4,10,4,10,6743.06,20377.99,3.021620507528106,1,2608.5,0,0,14,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0453,6,10,6,10,15568.239999999998,8010.28,0.5144939637387568,1,2500.5,2,0,16,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0454,6,9,6,10,6144.7300000000005,14812.06,2.4101384213104056,1,4070.0,2,0,15,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0455,11,3,11,3,19202.970000000005,5931.6900000000005,0.3088783204722773,1,1475.0,0,0,14,BankB,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0456,5,4,5,5,14274.84,4825.35,0.3380081312202995,1,19125.0,0,0,9,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0457,10,6,10,6,23687.390000000003,9170.119999999999,0.3871145316334288,1,940.0,1,0,16,BankB,normal,0,0,0.015,flagged by model (no single rule dominates)
+ACC0458,8,9,8,10,20653.37,13316.89,0.644749270977522,1,2820.5,0,0,17,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0459,4,4,4,4,10210.380000000001,2737.7999999999997,0.2681126351188575,1,5853.0,0,0,8,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0460,7,9,7,9,8887.970000000001,25919.95,2.9159677667941275,1,2885.0,1,0,16,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0461,2,12,2,12,1083.87,26056.91,24.018463041654762,1,7133.5,2,0,14,BankA,normal,0,0,0.015,flagged by model (no single rule dominates)
+ACC0462,8,1,8,1,8619.95,264.47,0.030677593536675193,2,1317.0,0,0,9,BankD,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0463,4,9,4,9,2726.7599999999998,4146.71,1.5201887262809046,1,3518.0,1,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0464,5,5,5,5,13307.730000000001,26543.23,1.9944224580406993,1,3656.0,0,0,10,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0465,5,8,5,8,6912.530000000001,4108.48,0.5942666047590738,1,6683.0,1,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0466,8,9,8,9,38938.34,24865.39,0.6385673203500625,1,5183.0,3,0,17,BankD,normal,0,0,0.27,flagged by model (no single rule dominates)
+ACC0467,8,3,8,3,22788.4,13759.810000000001,0.6037811438651303,1,6566.0,0,0,11,BankA,normal,0,0,0.01,flagged by model (no single rule dominates)
+ACC0468,4,9,4,9,8441.0,12239.82,1.4498720682302773,1,5280.0,0,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0469,6,10,6,10,44788.020000000004,15827.99,0.35338996030723596,1,4303.5,0,0,16,BankD,normal,0,0,0.11,flagged by model (no single rule dominates)
+ACC0470,2,6,2,6,2310.48,6084.4,2.632252928859432,1,4703.5,0,0,8,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0471,4,4,4,4,6329.92,5192.37,0.8201604190228277,1,3463.0,0,0,8,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0472,6,7,6,8,10420.400000000001,14086.39,1.3516792369547275,1,2939.0,0,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0473,10,8,10,8,14012.65,14455.65,1.031540676411927,1,3318.0,1,0,18,BankD,normal,0,0,0.0,passes through ~103% of incoming money
+ACC0474,3,8,3,9,3075.6800000000003,12951.25,4.209488799615169,1,5946.5,1,0,11,BankA,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0475,5,7,5,7,4561.32,13351.99,2.9265790211997404,1,11058.0,0,0,12,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0476,6,6,6,7,5700.77,29850.190000000002,5.235249755777592,1,6270.0,1,0,12,BankC,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0477,4,13,4,14,11049.3,27919.370000000003,2.5265712243106524,1,3527.5,2,0,17,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0478,10,11,10,11,8891.72,17750.399999999998,1.9960596982700456,1,1509.5,1,0,21,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0479,74,11,80,11,31494.21,33797.369999999995,1.073095559610493,2,493.0,15,0,85,BankB,hub,0,0,0.02,passes through ~107% of incoming money
+ACC0480,6,10,6,10,7637.62,7485.1100000000015,0.9799034380555652,1,5040.5,1,0,16,BankD,normal,0,0,0.0,passes through ~98% of incoming money
+ACC0481,7,8,7,8,9295.140000000001,5060.55,0.5443711045659811,1,1717.5,0,0,15,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0482,2,5,2,5,3481.84,16549.559999999998,4.751742830563562,1,12590.5,1,0,7,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0483,5,10,5,10,4139.34,10584.94,2.5565388349749054,1,825.0,1,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0484,6,6,6,6,7728.91,2939.5600000000004,0.38028385841491047,1,5171.0,0,0,12,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0485,75,10,80,10,38378.09,35220.99,0.9177130046595685,3,596.5,11,0,85,BankA,hub,0,0,0.08,passes through ~92% of incoming money
+ACC0486,8,10,8,10,11721.5,16937.36,1.4448590317764982,1,3419.0,2,0,18,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0487,3,8,3,9,5827.97,22554.83,3.869436624309269,1,7326.0,0,0,11,BankC,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0488,5,8,5,10,4011.4799999999996,21953.109999999997,5.471207333120663,1,4392.0,1,0,13,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0489,2,9,2,9,1444.3899999999999,17280.07,11.955299261790936,1,986.5,0,0,11,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0490,6,6,6,6,7677.530000000001,7391.2699999999995,0.9625891935044858,1,16976.0,0,0,12,BankD,normal,0,0,0.0,passes through ~96% of incoming money
+ACC0491,3,10,3,10,1882.48,16536.82,8.779928642725167,1,5301.5,1,0,13,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0492,5,6,5,6,9271.75,10005.41,1.0790121592839232,1,2013.0,1,0,11,BankA,normal,0,0,0.0,passes through ~108% of incoming money
+ACC0493,5,10,5,10,7205.320000000001,13338.510000000002,1.8509461139666294,1,2174.0,1,0,15,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0494,8,11,8,11,15138.64,18849.14,1.2450190361197493,1,3654.0,1,0,19,BankA,normal,0,0,0.0,passes through ~125% of incoming money
+ACC0495,8,6,8,6,22129.32,16728.29,0.7558991465103081,1,1977.0,0,0,14,BankA,normal,0,0,0.005,flagged by model (no single rule dominates)
+ACC0496,6,6,6,6,9307.01,11324.320000000002,1.2166209533509311,1,1840.0,0,0,12,BankD,normal,0,0,0.0,passes through ~122% of incoming money
+ACC0497,5,7,5,8,4919.25,22362.27,4.5449458868959915,1,2133.5,0,0,12,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0498,2,8,2,8,5058.75,15872.720000000001,3.1370561786649542,1,2857.0,0,0,10,BankD,normal,0,0,0.0,flagged by model (no single rule dominates)
+ACC0499,7,7,7,7,6955.38,11427.699999999999,1.6427653463439316,1,3460.0,0,0,14,BankB,normal,0,0,0.0,flagged by model (no single rule dominates)
